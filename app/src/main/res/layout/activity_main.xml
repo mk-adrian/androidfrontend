@@ -18,15 +18,15 @@
 
 
         <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Health and Wellness App"
-            android:textSize="30sp"
-            android:textColor="@color/black"
-            android:textAlignment="center"
-            android:layout_marginTop="30dp"
             android:id="@+id/title"
-            />
+            android:layout_width="match_parent"
+            android:layout_height="67dp"
+            android:layout_marginTop="30dp"
+            android:background="#500500"
+            android:text="Health and Wellness App"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="30sp" />
 
         <ImageView
             android:layout_width="wrap_content"
@@ -37,12 +37,21 @@
             android:id="@+id/image1"
             />
 
+
+<!--        banner view-->
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="30dp"
             android:backgroundTint="@color/black"
-            android:text="Healthy Recipes "
+            android:text="Healthy Recipes"
             android:textSize="20sp"
             android:id="@+id/recipes"
             />
@@ -97,6 +106,27 @@
             android:id="@+id/motivation"
             />
 
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_margin="30dp"
+            android:text="Weekly Goals"
+            android:textSize="20sp"
+            android:id="@+id/goals"
+            />
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_margin="30dp"
+            android:text="Check Progress"
+            android:textSize="20sp"
+            android:id="@+id/progress"
+            />
 
 
 

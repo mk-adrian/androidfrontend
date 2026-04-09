@@ -6,6 +6,7 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#6F1D1D"
     tools:context=".Meditation">
 
     <TextView
@@ -15,8 +16,8 @@
         android:textSize="30sp"
         android:textAlignment="center"
         android:layout_marginTop="30dp"
-        android:textColor="#4B0F0F"
-
+        android:textColor="#000000"
+        android:background="#2E0A0A"
         />
 
     <ImageView
@@ -25,5 +26,14 @@
         android:layout_margin="30dp"
         android:scaleType="centerCrop"
         android:src="@drawable/image1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="145dp"
+        android:layout_marginTop="20dp"
+        android:text="Daily meditation lowers stress, improves focus, and boosts emotional health. It helps you stay calm, sleep better, and handle life’s challenges with a clear mind."
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
 
 </LinearLayout>
